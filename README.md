@@ -13,6 +13,12 @@ A lightweight, offline desktop tool that cleans source-code comments before you 
 - **One-package export:** Combines included files into a single text package with file-path headers. Copy it to the clipboard or export it as TXT/Markdown.
 - **No external dependencies:** Python standard library only.
 
+---
+
+
+<img width="1187" height="785" alt="image" src="https://github.com/user-attachments/assets/cbb02c4f-6c13-4d86-be79-1f233d49db0d" />
+
+
 ## Requirements
 
 - Python 3.9 or newer.
